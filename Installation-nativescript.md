@@ -85,6 +85,15 @@ $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/
 ```
 Collez la ligne précédente dans votre Terminal.
 
+## Installation de Node et du JDK
+
+
+## Installation d'Android Studio
+
+
+
+## Installation du NativeScript CLI
+
 
 # Crédits
 Documentation officielle : https://docs.nativescript.org/environment-setup.html#windows-android
