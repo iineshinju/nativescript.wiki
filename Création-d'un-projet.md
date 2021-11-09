@@ -71,7 +71,7 @@ cd newproject
 3. Exécuter la commande `nativescript run android --emulator` ou `nativescript run ios --emulator` selon s'il s'agit d'un projet android ou ios.
 4. Vous devrez voir sur votre appareil virtuel ou physique votre application fonctionner.
 
-### Warning Windows
+### Warning
 
 Si vous avez un message d'erreur, les causes peuvent être multiples.
 Pour cela : 
