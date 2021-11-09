@@ -11,7 +11,7 @@ Pour cela :
 3. Si votre sélection n'est pas installé, télécharger là, une fois le téléchargement fini, cliquer sur **Next** puis sur **Finish** pour créer l'AVD.
 4. La nouveau AVD devrait apparaître dans la liste et vous devriez pouvoir appuyer sur le bouton "jouer" pour démarrer l'appareil virtuel.
 
-### Warning
+### Warning Windows
 
 Si votre machine virtuelle ne se lance pas, les causes peuvent être multiples.
 Pour cela : 
@@ -56,7 +56,7 @@ Félicitations !! Votre projet est créé. Il faut maintenant pouvoir le lancer.
 3. Exécuter la commande `nativescript run android --emulator` ou `nativescript run ios --emulator` selon s'il s'agit d'un projet android ou ios.
 4. Vous devrez voir sur votre appareil virtuel ou physique votre application fonctionner.
 
-### Warning
+### Warning Windows
 
 Si vous avez un message d'erreur, les causes peuvent être multiples.
 Pour cela : 
