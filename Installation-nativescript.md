@@ -62,6 +62,17 @@ Ajouter l'Android platform-tools à path.
 La localisation par défaut est dans le dossier platform-tools de Android SDK au chemin `
 %LOCALAPPDATA%\Android\Sdk\platform-tools`
 
+### Installation du NativeScript CLI
+
+Ouvrir une fenêtre d'invite de commandes et lancer la commande `npm install -g nativescript`
+
+Pour vérifier si l'installation s'est effectué correctement, ouvrer une nouvelle fenêtre d'invite de commande et lancer la commande `ns doctor android`
+
+Si vous voyez écrit **No issues were detected** le système a été installé avec succès.
+
+### En cas d'erreur
+* Vérifier les points mis en erreur par ns doctor.
+
 ## Installation sur Mac
 
 # Crédits
