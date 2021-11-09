@@ -76,7 +76,7 @@ cd newproject
 Si vous avez un message d'erreur, les causes peuvent être multiples.
 Pour cela : 
 * Vérifier si vous avez bien un appareil (physique ou virtuel) de connecter lors de la recherche d'appareil.
-* Vérifier si vous avez Gradle en tapant `gradle` dans une invite de commandes. Sinon l'installer, si l'erreur vient de là.
+* Vérifier si vous avez Gradle en tapant `gradle` dans une invite de commandes. Sinon l'installer, si l'erreur vient de là (error ./gradlew).
 * Vérifier votre version de java en tapant `java -version` dans une invite de commandes. Vous devriez avoir la version openjdk8.
 
 Si aucune de ces vérifications ne règlent votre problème, regarder s'il n'y a pas de réponse dans les forums.
