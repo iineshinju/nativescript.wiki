@@ -50,7 +50,6 @@ Configurer l'environnement de variable `ANDROID_HOME`pour NativeSctipt pour êtr
     Under the "User variables for..." click on New... to create the ANDROID_HOME user variable that points to the path of the Android SDK:
 
 ## Installation sur Mac
-# Création d'un projet
 
 # Crédits
 Documentation officielle : https://docs.nativescript.org/environment-setup.html#windows-android
