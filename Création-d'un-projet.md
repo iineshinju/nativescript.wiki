@@ -19,5 +19,12 @@ Pour cela :
 * Vérifier l'espace de votre ordinateur
 * Vérifier  si dans SDK Tools (Android SDK > SDK Tools) vous avez bien **Android Emulator** et **Intel x86 Emulator Accelerator (HAXM installer)** ou **Android Emulator Hypervisor Driver for AMD Processors (installer)** de cocher (Intel ou AMD à choisir en fonction de votre processeur).
 * Vérifier si vous avez bien le dossier extras dans le dossier de votre sdk. Si le fichier existe, ouvrez un invite de commande et déplacer vous dans le dossier extras du SDK, normalement ce chemin `cd C:\Users\<votre-nom-utilisateur>\AppData\Local\Android\Sdk\extras\google\Android_Emulator_Hypervisor_Driver`. Et lancer l'installer avec `silent_install.bat`.
+* Vérifier que l'emulateur est autorisé dans votre BIOS.
+
+Si aucune de ces vérifications ne règlent votre problème, regarder s'il n'y a pas de réponses dans les forums, sinon utiliser un appareil physique android.
+
+### Utilisation d'un appareil physique
+
+
 
 ## Création d'un nouveau projet
