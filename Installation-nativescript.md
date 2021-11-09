@@ -71,6 +71,21 @@ Si vous avez une erreur, vérifier et corriger les points mis en erreur par ns d
 
 # Installation sur Mac
 
+## Prérequis
+vous aurez besoin de :
+* Node
+* NativeScript CLI (command line interface)
+* Android Studio
+* JDK (java development kit)
+La documentation de NativeScript recommande d'utiliser `Homebrew` pour installer les dépendances requises, un gestionnaire de paquets populaire pour macOS.
+
+## Installation de Homebrew
+```
+$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+Collez-le dans une invite de shell macOS Terminal ou Linux.
+
+
 # Crédits
 Documentation officielle : https://docs.nativescript.org/environment-setup.html#windows-android
 La majorité des points abordées sont la traduction de la documentation officielle.
