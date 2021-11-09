@@ -15,7 +15,7 @@ vous aurez besoin de :
 La documentation de NativeScript recommande d'utiliser `Chocolatey` pour installer les dépendances requises.
 We recommend using Chocolatey to install the required dependencies — a popular package manager for Windows.
 
-**Installation de Chocolatey**
+### Installation de Chocolatey
 
 1. Exécutez en tant qu'administrateur une fenêtre d'invite de commandes (clique droit et sélectionner "Exécutez en tant qu'administrateur".
 2. Lancer `Get-ExecutionPolicy`. Si la commande retourne `Restricted`, alors lancer `Set-ExecutionPolicy AllSigned` ou `Set-ExecutionPolicy Bypass -Scope Process`.
@@ -24,13 +24,13 @@ We recommend using Chocolatey to install the required dependencies — a popular
 4. Attendre que la commande se termine.
 5. S'il n'y a pas de message d'erreur, vous êtes prêt à utiliser Chocolatey.
 
-**Installation de Node et du JDK**
+### Installation de Node et du JDK
 
 Pour installer Node et JDK, ouvrez en tant qu'administrateur une fenêtre d'invite de commandes et lancer la commande suivante : 
 `choco install -y nodejs.install openjdk8`
 
 
-**Installation d'Android Studio**
+### Installation d'Android Studio
 
 Aller sur https://developer.android.com/studio pour télécharger et installer Android Studio.
 Dans l'assistant d'installation, assurez-vous d'avoir sélectionné les composants suivants : 
@@ -41,7 +41,7 @@ Dans l'assistant d'installation, assurez-vous d'avoir sélectionné les composan
 
 Android Studio installe par défaut la dernière version d'Android SDK, qui dans la majorité des cas est tout ce dont nous avons besoin pour créer une application NativeScript.
 
-**Configuration**
+### Configuration
 
 Configurer l'environnement de variable `ANDROID_HOME`pour NativeSctipt pour être capable de trouver l'Android SDK.
 1. Chercher "Modifier les variables d'environnement système" dans la barre de recherche Windows et le selectionner.
