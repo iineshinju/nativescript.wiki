@@ -18,14 +18,18 @@ La documentation de NativeScript recommande d'utiliser `Chocolatey` pour install
 1. Exécutez en tant qu'administrateur une fenêtre d'invite de commandes (clique droit et sélectionner "Exécutez en tant qu'administrateur").
 2. Lancer `Get-ExecutionPolicy`. Si la commande retourne `Restricted`, alors lancer `Set-ExecutionPolicy AllSigned` ou `Set-ExecutionPolicy Bypass -Scope Process`.
 3. Puis lancer la commande suivante : 
-`Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))`
+```
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+```
 4. Attendre que la commande se termine.
 5. S'il n'y a pas de message d'erreur, vous êtes prêt à utiliser Chocolatey.
 
 ## Installation de Node et du JDK
 
 Pour installer Node et JDK, ouvrez en tant qu'administrateur une fenêtre d'invite de commandes et lancer la commande suivante : 
-`choco install -y nodejs.install openjdk8`
+```
+choco install -y nodejs.install openjdk8
+```
 
 ## Installation d'Android Studio
 
@@ -60,7 +64,10 @@ La localisation par défaut est dans le dossier platform-tools de Android SDK au
 
 ## Installation du NativeScript CLI
 
-Ouvrir une fenêtre d'invite de commandes et lancer la commande `npm install -g nativescript`
+Ouvrir une fenêtre d'invite de commandes et lancer la commande 
+```
+npm install -g nativescript
+```
 
 Pour vérifier si l'installation s'est effectué correctement, ouvrer une nouvelle fenêtre d'invite de commande et lancer la commande `ns doctor android`
 
