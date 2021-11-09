@@ -10,7 +10,7 @@ Pour l'image système, sélectionner la dernière version (l'API en haut de la l
 Si votre sélection n'est pas installé, télécharger là, une fois le téléchargement fini, cliquer sur **Next** puis sur **Finish** pour créer l'AVD.
 La nouveau AVD devrait apparaître dans la liste et vous devriez pouvoir appuer sur le bouton "jouer" pour démarrer l'appareil virtuel.
 
-**Warning**
+### Warning
 
 Si votre machine virtuel ne se lance pas, les causes peuvent être multiple.
 Pour cela : 
@@ -25,6 +25,17 @@ Si aucune de ces vérifications ne règlent votre problème, regarder s'il n'y a
 
 ### Utilisation d'un appareil physique
 
+Vous devez mettre votre appareil android en mode développeur.
+Pour mettre en mode développeur, celà devrait être comme ci-dessous (sinon vérifier pour votre appareil sur le web) : 
+1. Accéder aux Paramètres principaux de votre appareil.
+2. Faites défiler vers le bas pour trouver À propos du périphérique et appuyez dessus.
+3. Localiser Version MIUI ou Android et touchez plusieurs fois. Au bout de 7 fois, vous recevrez un message " Vous êtes maintenant un développeur! " sur l'écran de votre appareil. Si celà n'est pas le cas, chercher comment faire pour votre appareil.
 
+Puis vous devez activer le débogage USB sur votre téléphone (comme précédemment chercher si besoin) : 
+1. Revenir aux Paramètres.
+2. Exécutez Paramètres supplémentaires (ou vous devriez avoir un nouvel onglet) et appuyez sur Options du développeur pour l'activer.
+3. Faites défiler vers le bas pour trouver l'option Débogage USB et activez-la.
+
+Maintenant, vous avez activé le débogage USB sur vos périphériques.
 
 ## Création d'un nouveau projet
