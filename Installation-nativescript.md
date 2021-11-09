@@ -83,7 +83,7 @@ La documentation de NativeScript recommande d'utiliser `Homebrew` pour installer
 ```
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-Collez-le dans une invite de shell macOS Terminal ou Linux.
+Collez la ligne précédente dans votre Terminal.
 
 
 # Crédits
