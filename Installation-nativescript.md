@@ -91,6 +91,10 @@ $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/
 Collez la ligne précédente dans votre Terminal.
 
 ## Installation de Node et du JDK
+Une fois Homebrew installé, pour installer Node, ouvrez un Terminal et exécutez la commande suivante :
+```
+brew install node
+```
 
 
 ## Installation d'Android Studio
