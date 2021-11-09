@@ -59,7 +59,7 @@ cd newproject
 
 Félicitations !! Votre projet est créé. Il faut maintenant pouvoir le lancer.
 
-> Vous pouvez également créer des projets à partir de templates spécifique : https://v6.docs.nativescript.org/angular/app-templates/app-templates
+> Vous pouvez également créer des projets à partir de templates spécifique : https://v6.docs.nativescript.org/app-templates/app-templates.html
 
 ## Visualiser un projet sur votre appareil
 
