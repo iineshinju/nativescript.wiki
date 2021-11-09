@@ -49,7 +49,7 @@ Créer un projet est en fait un processus assez simple, nous allons commencer pa
 ```
 ns create newproject
 ```
-> Vous devrez choisir avec quel langage écrire votre code, puis à partir de quel template vous souhaitez commencer.
+> Vous devrez choisir avec quel langage écrire votre code, puis à partir de quel template par défaut vous souhaitez commencer.
 2. La commande va créer un dossier _newproject_ à l'emplacement où vous vous trouvez où vous pourrez y lancer vos commandes nativescript.
 3. Vous aurez besoin de changer d'emplacement pour le nouveau dossier en tapant : 
 ```
@@ -58,6 +58,8 @@ cd newproject
 4. Puis taper : `nativescript platform add android` et/ou `nativescript platform add ios` selon votre système d'exploitation et le type d'application que vous souhaitez créer.
 
 Félicitations !! Votre projet est créé. Il faut maintenant pouvoir le lancer.
+
+> Vous pouvez également créer des projets à partir de templates spécifique : https://v6.docs.nativescript.org/angular/app-templates/app-templates
 
 ## Visualiser un projet sur votre appareil
 
