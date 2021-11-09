@@ -95,6 +95,12 @@ Une fois Homebrew installé, pour installer Node, ouvrez un Terminal et exécute
 ```
 brew install node
 ```
+Pour installer un JDK, exécutez la commande suivante :
+```
+brew tap AdoptOpenJDK/openjdk
+brew install --cask adoptopenjdk15
+```
+
 
 
 ## Installation d'Android Studio
