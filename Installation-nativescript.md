@@ -41,13 +41,26 @@ Dans l'assistant d'installation, assurez-vous d'avoir sélectionné les composan
 
 Android Studio installe par défaut la dernière version d'Android SDK, qui dans la majorité des cas est tout ce dont nous avons besoin pour créer une application NativeScript.
 
-### Configuration
+### Configuration d'Android
 
 Configurer l'environnement de variable `ANDROID_HOME`pour NativeSctipt pour être capable de trouver l'Android SDK.
 1. Chercher "Modifier les variables d'environnement système" dans la barre de recherche Windows et le selectionner.
 2. Cliquer sur "Variables d'environnement".
-3. Sous "Variable utilisateur pour X" cliquer
-    Under the "User variables for..." click on New... to create the ANDROID_HOME user variable that points to the path of the Android SDK:
+3. Sous "Variable utilisateur pour X", cliquer sur Nouvelle... pour créer la variable utilisateur ANDROID_HOME qui pointe le chemin de l'Android SDK:
+![](https://docs.nativescript.org/assets/new_user_variable_dialog.27b3e9fa.png)
+
+Le SDK est par défaut au chemin `%LOCALAPPDATA%\Android\Sdk`
+
+Pour trouver le chemin du SDK, aller dans les paramètres d'Android Studio, naviguer vers Appearance & Behavior › System Settings › Android SDK et copier la localisation de Android SDK ou aller sur SDK Manager et copier la localisation.
+
+Ajouter l'Android platform-tools à path.
+
+1. Chercher "Modifier les variables d'environnement système" dans la barre de recherche Windows et le selectionner.
+2. Cliquer sur "Variables d'environnement".
+3. Sous "Variable utilisateur pour X", sélectionner la variable Path et cliquer sur Modifier... Ensuite cliquer sur nouveau et ajouter le chemin de platform-tools à la liste.
+
+La localisation par défaut est dans le dossier platform-tools de Android SDK au chemin `
+%LOCALAPPDATA%\Android\Sdk\platform-tools`
 
 ## Installation sur Mac
 
