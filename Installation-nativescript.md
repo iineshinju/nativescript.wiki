@@ -5,18 +5,17 @@ Avec le système d'exploitation Mac, l'utilisateur peut créer une application A
 # Installation sur Windows
 
 ## Prérequis
-vous aurez besoin de :
+Vous aurez besoin de :
 * Node
 * NativeScript CLI (command line interface)
 * Android Studio
 * JDK (java development kit)
 
 La documentation de NativeScript recommande d'utiliser `Chocolatey` pour installer les dépendances requises.
-We recommend using Chocolatey to install the required dependencies — a popular package manager for Windows.
 
 ## Installation de Chocolatey
 
-1. Exécutez en tant qu'administrateur une fenêtre d'invite de commandes (clique droit et sélectionner "Exécutez en tant qu'administrateur".
+1. Exécutez en tant qu'administrateur une fenêtre d'invite de commandes (clique droit et sélectionner "Exécutez en tant qu'administrateur").
 2. Lancer `Get-ExecutionPolicy`. Si la commande retourne `Restricted`, alors lancer `Set-ExecutionPolicy AllSigned` ou `Set-ExecutionPolicy Bypass -Scope Process`.
 3. Puis lancer la commande suivante : 
 `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))`
@@ -49,16 +48,15 @@ Configurer l'environnement de variable `ANDROID_HOME`pour NativeSctipt pour êtr
 
 Le SDK est par défaut au chemin `%LOCALAPPDATA%\Android\Sdk`
 
-Pour trouver le chemin du SDK, aller dans les paramètres d'Android Studio, naviguer vers Appearance & Behavior › System Settings › Android SDK et copier la localisation de Android SDK ou aller sur SDK Manager et copier la localisation.
+Pour trouver le chemin du SDK, aller dans les paramètres d'Android Studio, naviguer vers Appearance & Behavior › System Settings › Android SDK et copier la localisation d'Android SDK ou aller sur SDK Manager et copier la localisation.
 
-Ajouter l'Android platform-tools à path.
+Ajouter l'Android platform-tools à Path.
 
-1. Chercher "Modifier les variables d'environnement système" dans la barre de recherche Windows et le selectionner.
+1. Chercher "Modifier les variables d'environnement système" dans la barre de recherche Windows et le sélectionner.
 2. Cliquer sur "Variables d'environnement".
-3. Sous "Variable utilisateur pour X", sélectionner la variable Path et cliquer sur Modifier... Ensuite cliquer sur nouveau et ajouter le chemin de platform-tools à la liste.
+3. Sous "Variable utilisateur pour X", sélectionner la variable Path et cliquer sur Modifier... Ensuite cliquer sur "Nouveau" et ajouter le chemin de platform-tools à la liste.
 
-La localisation par défaut est dans le dossier platform-tools de Android SDK au chemin `
-%LOCALAPPDATA%\Android\Sdk\platform-tools`
+La localisation par défaut est dans le dossier platform-tools de Android SDK au chemin `%LOCALAPPDATA%\Android\Sdk\platform-tools`
 
 ## Installation du NativeScript CLI
 
@@ -66,7 +64,7 @@ Ouvrir une fenêtre d'invite de commandes et lancer la commande `npm install -g 
 
 Pour vérifier si l'installation s'est effectué correctement, ouvrer une nouvelle fenêtre d'invite de commande et lancer la commande `ns doctor android`
 
-Si vous voyez écrit **No issues were detected** le système a été installé avec succès.
+Si vous voyez écris **No issues were detected** le système a été installé avec succès.
 Si vous avez une erreur, vérifier et corriger les points mis en erreur par ns doctor.
 
 # Installation sur Mac
@@ -97,4 +95,4 @@ Collez la ligne précédente dans votre Terminal.
 
 # Crédits
 Documentation officielle : https://docs.nativescript.org/environment-setup.html#windows-android
-La majorité des points abordées sont la traduction de la documentation officielle.
+La majorité des points abordée sont la traduction de la documentation officielle.
