@@ -1,11 +1,10 @@
-# Installation
 Nativescript permet de créer des applications Android et IOS.
 Avec le système d'exploitation Windows, l'utilisateur peut créer uniquement une application Android et non des applications IOS, car le système ne permet pas de construire des projets IOS.
 Avec le système d'exploitation Mac, l'utilisateur peut créer une application Android et IOS, puisque Mac permet la création de code native IOS.
 
-## Installation sur Windows
+# Installation sur Windows
 
-### Prérequis
+## Prérequis
 vous aurez besoin de :
 * Node
 * NativeScript CLI (command line interface)
@@ -15,7 +14,7 @@ vous aurez besoin de :
 La documentation de NativeScript recommande d'utiliser `Chocolatey` pour installer les dépendances requises.
 We recommend using Chocolatey to install the required dependencies — a popular package manager for Windows.
 
-### Installation de Chocolatey
+## Installation de Chocolatey
 
 1. Exécutez en tant qu'administrateur une fenêtre d'invite de commandes (clique droit et sélectionner "Exécutez en tant qu'administrateur".
 2. Lancer `Get-ExecutionPolicy`. Si la commande retourne `Restricted`, alors lancer `Set-ExecutionPolicy AllSigned` ou `Set-ExecutionPolicy Bypass -Scope Process`.
@@ -24,13 +23,12 @@ We recommend using Chocolatey to install the required dependencies — a popular
 4. Attendre que la commande se termine.
 5. S'il n'y a pas de message d'erreur, vous êtes prêt à utiliser Chocolatey.
 
-### Installation de Node et du JDK
+## Installation de Node et du JDK
 
 Pour installer Node et JDK, ouvrez en tant qu'administrateur une fenêtre d'invite de commandes et lancer la commande suivante : 
 `choco install -y nodejs.install openjdk8`
 
-
-### Installation d'Android Studio
+## Installation d'Android Studio
 
 Aller sur https://developer.android.com/studio pour télécharger et installer Android Studio.
 Dans l'assistant d'installation, assurez-vous d'avoir sélectionné les composants suivants : 
@@ -41,7 +39,7 @@ Dans l'assistant d'installation, assurez-vous d'avoir sélectionné les composan
 
 Android Studio installe par défaut la dernière version d'Android SDK, qui dans la majorité des cas est tout ce dont nous avons besoin pour créer une application NativeScript.
 
-### Configuration d'Android
+## Configuration d'Android
 
 Configurer l'environnement de variable `ANDROID_HOME`pour NativeSctipt pour être capable de trouver l'Android SDK.
 1. Chercher "Modifier les variables d'environnement système" dans la barre de recherche Windows et le selectionner.
@@ -62,19 +60,17 @@ Ajouter l'Android platform-tools à path.
 La localisation par défaut est dans le dossier platform-tools de Android SDK au chemin `
 %LOCALAPPDATA%\Android\Sdk\platform-tools`
 
-### Installation du NativeScript CLI
+## Installation du NativeScript CLI
 
 Ouvrir une fenêtre d'invite de commandes et lancer la commande `npm install -g nativescript`
 
 Pour vérifier si l'installation s'est effectué correctement, ouvrer une nouvelle fenêtre d'invite de commande et lancer la commande `ns doctor android`
 
 Si vous voyez écrit **No issues were detected** le système a été installé avec succès.
+Si vous avez une erreur, vérifier et corriger les points mis en erreur par ns doctor.
 
-### En cas d'erreur
-* Vérifier les points mis en erreur par ns doctor.
-
-## Installation sur Mac
+# Installation sur Mac
 
 # Crédits
 Documentation officielle : https://docs.nativescript.org/environment-setup.html#windows-android
-La majorité des points abordées sont la traduction de la documentation officielle
+La majorité des points abordées sont la traduction de la documentation officielle.
