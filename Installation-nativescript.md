@@ -101,14 +101,32 @@ brew tap AdoptOpenJDK/openjdk
 brew install --cask adoptopenjdk15
 ```
 
-
-
 ## Installation d'Android Studio
 
+Aller sur https://developer.android.com/studio pour télécharger et installer Android Studio.
+Dans l'assistant d'installation, assurez-vous d'avoir sélectionné les composants suivants : 
+* Android SDK
+* Android SDK Platform
+* Android Virtual Device
+* Performance (Intel ® HAXM) — optional
 
+Configurez la variable d'environnement `ANDROID_HOME` pour NativeScript afin de pouvoir trouver le SDK Android et ajoutez les outils requis au chemin.
+Add the following lines to your shell profile, usually `~/.bash_profile` or `~/.bashrc`, or if you are using `zsh` then `~/.zprofile` or `~/.zshrc` config file:
+```
+export ANDROID_HOME=$HOME/Library/Android/sdk
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+```
 
 ## Installation du NativeScript CLI
-
+exécutez la commande suivante :
+```
+npm install -g nativescript
+```
+Pour vérifier si l'installation a réussi, ouvrez une nouvelle fenêtre de terminal pour vous assurer que les nouvelles variables d'environnement sont chargées et exécuter la commande :
+```
+ns doctor android
+```
+Si vous voyez `No issues were detected`, vous avez correctement configuré votre système.
 
 # Crédits
 Documentation officielle : https://docs.nativescript.org/environment-setup.html#windows-android
