@@ -35,4 +35,6 @@ Au lieu d'avoir un  alert("Button pressed !!"), vous devrez avoir une alerte per
 
 Bonne chance.
 
-PS : Si vous ne voyez pas de changement n'hésitez pas à fermer et réouvrir l'application sur votre téléphone.
+PS :
+* Si vous ne voyez pas de changement n'hésitez pas à fermer et réouvrir l'application sur votre téléphone.
+* Si le message d'alert, "C'est partie" vous gène, remplacez le label de l'étape 2 `<Label textWrap="true" text="Bienvenue à ce TP" color="blue" loaded="showStartDialog" />` par `<Label textWrap="true" text="Bienvenue à ce TP" color="blue"/>` en n'oubliant pas d'y remettre vos modifications.
