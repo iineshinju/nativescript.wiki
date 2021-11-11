@@ -27,7 +27,7 @@ La classe .description-label dans **app/app.css** va s'appliquer à ce Label.
 
 > Vous deviez avoir le même résultat que montrer sur le PowerPoint.
 7. Aller sur **home/home-page.js**. Prendre exemple sur la fonction showStartDialog pour modifier la fonction onTap. 
-Au lieu d'avoir un  alert("Button pressed !!"), vous devrez avoir une alerte personnalisé avec comme titre: "Sauvegarde", comme message: "Vous venez de sauvegarder", comme bouton ok: "Super !", comme cancelable: false et comme message dans la console: "Vous avez appuyer sur le bouton sauvegarder".
+Au lieu d'avoir un  alert("Button pressed !!"), vous devrez avoir une alerte personnalisé avec comme titre: `"Sauvegarde"`, comme message: `"Vous venez de sauvegarder"`, comme bouton ok: `"Super !"`, comme cancelable: `false` et comme message dans la console: `"Vous avez appuyer sur le bouton sauvegarder"`.
 
 > Pour vous aidez voir https://v6.docs.nativescript.org/ui/components/dialogs#alert-dialog 
 
