@@ -25,6 +25,9 @@ La classe .description-label dans **app/app.css** va s'appliquer à ce Label.
 6. Aller sur **home/home-page.js**. Dans la fonction "onSwitchLoaded(argsloaded)", remplacer `console.log(`La valeur est ${isChecked}`)` par : si isChecked est vrai un console.log affichant "Vous avez accepter, la valeur du switch est true" et s'il est faux affichant "Vous avez refuser, la valeur du switch est false".
 > Sur votre Device Logs de play.nativescript vous devrez voir ce nouveau message dans la console.
 7. Prendre exemple sur la fonction showStartDialog pour modifier la fonction onTap. Pour vous aidez voir https://v6.docs.nativescript.org/ui/components/dialogs#alert-dialog 
-    Le titre devra être: "Sauvegarde", le message: "Vous venez de sauvegarder", le bouton ok devra afficher: "Super !", le cancelable: false et le message dans la console devra être "Vous avez appuyer sur le bouton sauvegarder".
+
+Au lieu d'avoir un  alert("Button pressed !!"), vous devrez avoir une alerte personnalisé avec comme titre: "Sauvegarde", comme message: "Vous venez de sauvegarder", comme bouton ok: "Super !", comme cancelable: false et comme message dans la console: "Vous avez appuyer sur le bouton sauvegarder".
 
 Bonne chance.
+
+PS : Si vous ne voyez pas de changement n'hésitez pas à fermer et réouvrir l'application sur votre téléphone.
