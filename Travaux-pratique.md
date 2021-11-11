@@ -6,7 +6,7 @@ Pour cela, nous allons aller sur la page de nativescript en ligne : https://play
 Vous devrez télécharger l'application NativeScript Playground et NativeScript Preview sur votre mobile.
 
 # Pour démarrer
-1. Aller sur https://play.nativescript.org/?template=play-js&id=gZ5abS&v=8
+1. Aller sur https://play.nativescript.org/?template=play-js&id=gZ5abS
 2. Télécharger l'application et scanner le QR code. Vous devriez avoir le code que vous devrez modifier.
 
 # Étapes
