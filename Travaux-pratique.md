@@ -11,5 +11,20 @@ Vous devrez télécharger l'application NativeScript Playground et NativeScript 
 
 # Étapes
 1. Aller sur **app/app.css** et effectuer le changement `forest.css` par `sky.css`.
-> La couleur du bandeau en haut devrait passer de vert à bleu.
-2.
+> Avez-vous constaté le changement de couleur ?
+La couleur du bandeau devrait passer de vert à bleu.
+2. Aller sur **home/home-page.xml** et ajouter `class="h2 description-label"` au premier Label.
+> Avez-vous vu le changement de mise en page ? 
+La classe .description-label dans **app/app.css** va s'appliquer à ce Label.
+3. Créer un nouveau Label dont le texte sera :"Adresse mail : " et la couleur sera : color="blue".
+> Un nouveau texte en bleu s'affichera.
+4. Dans le premier TextField, changer le `keyboardType="phone"` par `keyboardType="email"`.
+> Avez-vous constatez le changement de votre clavier ?
+5. Ajouter un `secure="true"` et un `hint="Votre mot de passe ici"` dans le second TextField.
+> Voyez-vous un changement lorsque vous écrivez du texte ? Il est maintenant caché.
+6. Aller sur **home/home-page.js**. Dans la fonction "onSwitchLoaded(argsloaded)", remplacer `console.log(`La valeur est ${isChecked}`)` par : si isChecked est vrai un console.log affichant "Vous avez accepter, la valeur du switch est true" et s'il est faux affichant "Vous avez refuser, la valeur du switch est false".
+> Sur votre Device Logs de play.nativescript vous devrez voir ce nouveau message dans la console.
+7. Prendre exemple sur la fonction showStartDialog pour modifier la fonction onTap. Pour vous aidez voir https://v6.docs.nativescript.org/ui/components/dialogs#alert-dialog 
+    Le titre devra être: "Sauvegarde", le message: "Vous venez de sauvegarder", le bouton ok devra afficher: "Super !", le cancelable: false et le message dans la console devra être "Vous avez appuyer sur le bouton sauvegarder".
+
+Bonne chance.
