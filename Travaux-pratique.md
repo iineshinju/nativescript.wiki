@@ -22,11 +22,16 @@ La classe .description-label dans **app/app.css** va s'appliquer à ce Label.
 > Avez-vous constatez le changement de votre clavier ?
 5. Ajouter un `secure="true"` et un `hint="Votre mot de passe ici"` dans le second TextField.
 > Voyez-vous un changement lorsque vous écrivez du texte ? Il est maintenant caché.
-6. Aller sur **home/home-page.js**. Dans la fonction "onSwitchLoaded(argsloaded)", remplacer `console.log(`La valeur est ${isChecked}`)` par : si isChecked est vrai un console.log affichant "Vous avez accepter, la valeur du switch est true" et s'il est faux affichant "Vous avez refuser, la valeur du switch est false".
-> Sur votre Device Logs de play.nativescript vous devrez voir ce nouveau message dans la console.
-7. Prendre exemple sur la fonction showStartDialog pour modifier la fonction onTap. Pour vous aidez voir https://v6.docs.nativescript.org/ui/components/dialogs#alert-dialog 
+6. Ajouter après le Label "Date de naissance :" un _DatePicker_ contenant seulement les propriétés year, month et day et faire en sorte que lorsque la page se charge la fonction changeDatePicker s'active.
+> Pour vous aidez voir https://v6.docs.nativescript.org/ui/components/date-picker#usage 
 
+> Vous deviez avoir le même résultat que montrer sur le PowerPoint.
+7. Aller sur **home/home-page.js**. Prendre exemple sur la fonction showStartDialog pour modifier la fonction onTap. 
 Au lieu d'avoir un  alert("Button pressed !!"), vous devrez avoir une alerte personnalisé avec comme titre: "Sauvegarde", comme message: "Vous venez de sauvegarder", comme bouton ok: "Super !", comme cancelable: false et comme message dans la console: "Vous avez appuyer sur le bouton sauvegarder".
+
+> Pour vous aidez voir https://v6.docs.nativescript.org/ui/components/dialogs#alert-dialog 
+
+> Vous deviez avoir le même résultat que montrer sur le PowerPoint.
 
 Bonne chance.
 
