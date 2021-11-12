@@ -111,7 +111,7 @@ Dans l'assistant d'installation, assurez-vous d'avoir sélectionné les composan
 * Performance (Intel ® HAXM) — optional
 
 Configurez la variable d'environnement `ANDROID_HOME` pour NativeScript afin de pouvoir trouver le SDK Android et ajoutez les outils requis au chemin.
-Add the following lines to your shell profile, usually `~/.bash_profile` or `~/.bashrc`, or if you are using `zsh` then `~/.zprofile` or `~/.zshrc` config file:
+Ajouter les lignes suivantes au fichier de configuration shell profile, généralement `~/.bash_profile` ou `~/.bashrc`, ou si vous utilisez `zsh` alors `~/.zprofile` ou `~/.zshrc` :
 ```
 export ANDROID_HOME=$HOME/Library/Android/sdk
 export PATH=$PATH:$ANDROID_HOME/platform-tools
